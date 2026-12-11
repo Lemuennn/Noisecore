@@ -1,0 +1,171 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  font-family: 'Poppins';
+  background: #121212;
+  color:white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header{
+  background: linear-gradient(90deg, #7F00FF, #E100FF);
+  padding: 1rem 2rem;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.7rem;
+  font-weight: 600;
+  color: white;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  flex: 1;
+  justify-content: center;
+}
+
+.nav-links li {
+  text-align: center;
+}
+
+.nav-links a{
+  text-decoration: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active{
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.subscription-container{
+  flex: 1;
+  padding: 2rem;
+  max-width: 600px;
+  margin: 2rem auto;
+  background: #1e1e2f;
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(127, 0, 255, 0.4);
+}
+
+.subscription-container h1{
+  margin-bottom: 0.5rem;
+  color: #E100FF;
+}
+
+.subscription-container p{
+  margin-bottom: 1.5rem;
+  color: #bbbbbb;
+}
+
+.form-group{
+  margin-bottom: 1.5rem;
+}
+
+label{
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+
+input, select{
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #444;
+  border-radius: 6px;
+  background: #2b2b3f;
+  color: white;
+}
+
+input:focus, select:focus{
+  border-color: #E100FF;
+  outline: none;
+}
+
+.checkbox-group{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+button{
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(45deg, #7F00FF, #E100FF);
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover{
+  opacity: 0.9;
+}
+
+.error-message{
+  color: #ff4d4d;
+  font-size: 0.85rem;
+  margin-top: 5px;
+  display: none;
+}
+
+.invalid{
+  border-color: #ff4d4d;
+}
+
+.password-strength{
+  margin-top: 6px;
+  background: #444;
+  height: 6px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.password-strength-meter{
+  height: 100%;
+  width: 0%;
+  background: #76ff03;
+  transition: width 0.3s ease;
+}
+
+
+footer{
+  background: linear-gradient(90deg, #7F00FF, #E100FF);
+  text-align: center;
+  color: white;
+  padding: 1rem;
+  font-size: 0.85rem;
+  margin-top: auto;
+}
+
+@media screen and (max-width: 768px){
+  .subscription-container{
+    margin: 1rem;
+    padding: 1.5rem;
+  }
+
+  .nav-links{
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-start;
+  }
+}

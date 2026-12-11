@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Products</title>
+  <link href="https://fonts.googleapis.com/css?family=Poppins" rel="stylesheet">
+  <link rel="stylesheet" href="../css/product.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Noisecore</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#" class="active">Products</a></li>
+        <li><a href="deals.html">Deals</a></li>
+        <li><a href="subscription.html">Membership</a></li>
+        <li><a href="aboutus.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="home-container">
+    <section class="section">
+      <h2>Our Products</h2>
+      <div class="filter-container">
+        <div class="custom-select" id="customDropdown">
+            <div class="selected">All Categories</div>
+                <ul class="select-options">
+                    <li data-value="all">All Categories</li>
+                    <li data-value="headphones">Headphones</li>
+                    <li data-value="earbuds">Earbuds</li>
+                    <li data-value="speakers">Speakers</li>
+                    <li data-value="open-ear">Open-Ear Earbuds</li>
+                </ul>
+            </div>
+        </div>
+      <div class="card-grid" id="productGrid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Noisecore. Crafted with passion and sound.</p>
+  </footer>
+  <script src="../script/products.js"></script>
+  <script src = "../script/dropdown.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Membership</title>
+  <link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
+  <link rel="stylesheet" href="../css/subscription.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Noisecore</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="deals.html">Deals</a></li>
+        <li><a href="subscription.html" class="active">Membership</a></li>
+        <li><a href="aboutus.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="subscription-container">
+    <h1>Become a Noisecore Member</h1>
+    <p>Get exclusive deals and the latest product updates!</p>
+
+    <form id="subscription-form" novalidate>
+      <div class="form-group">
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName" name="fullName" placeholder="John Doe" />
+        <div class="error-message" id="nameError"></div>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="example@domain.com" />
+        <div class="error-message" id="emailError"></div>
+      </div>
+
+      <div class="form-group">
+        <label for="gender">Gender</label>
+        <select id="gender">
+          <option value="">-- Select --</option>
+          <option value="Man">Man</option>
+          <option value="Woman">Woman</option>
+          <option value="RNS">Rather not say</option>
+        </select>
+        <div class="error-message" id="genderError"></div>
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Minimum 5 characters" />
+        <div class="error-message" id="passwordError"></div>
+        <div class="password-strength">
+          <div class="password-strength-meter" id="password-meter"></div>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" name="dob" />
+        <div class="error-message" id="dobError"></div>
+      </div>
+
+      <div class="form-group checkbox-group">
+        <input type="checkbox" id="terms" />
+        <label for="terms">I agree to the Terms & Conditions</label>
+        <div class="error-message" id="termsError"></div>
+      </div>
+
+      <button type="submit">Join Now</button>
+      <label id="form-submit-error" class="form-error"></label>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Noisecore. Crafted with passion and sound.</p>
+  </footer>
+
+  <script src="../script/subscription.js"></script>
+</body>
+</html>
